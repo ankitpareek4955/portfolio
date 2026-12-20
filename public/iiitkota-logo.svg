@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="IIIT Kota placeholder logo">
+  <rect width="120" height="120" rx="60" fill="#18181b" />
+  <rect x="6" y="6" width="108" height="108" rx="54" fill="none" stroke="#3f3f46" stroke-width="1.5" />
+  <path d="M60 30L92 46L60 62L28 46L60 30Z" fill="none" stroke="#fafafa" stroke-width="4" stroke-linejoin="round" />
+  <path d="M40 53V72C40 77 49 82 60 82C71 82 80 77 80 72V53" fill="none" stroke="#a1a1aa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="60" y="99" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#e4e4e7">IIITK</text>
+</svg>

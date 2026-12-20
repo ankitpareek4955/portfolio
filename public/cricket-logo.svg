@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="IIIT Kota Cricket Team placeholder logo">
+  <rect width="120" height="120" rx="60" fill="#18181b" />
+  <rect x="6" y="6" width="108" height="108" rx="54" fill="none" stroke="#3f3f46" stroke-width="1.5" />
+  <circle cx="60" cy="54" r="21" fill="none" stroke="#fafafa" stroke-width="3.5" />
+  <path d="M45 39C53 48 53 60 45 69" fill="none" stroke="#a1a1aa" stroke-width="2.5" stroke-dasharray="3 3" stroke-linecap="round" />
+  <path d="M75 39C67 48 67 60 75 69" fill="none" stroke="#a1a1aa" stroke-width="2.5" stroke-dasharray="3 3" stroke-linecap="round" />
+  <text x="60" y="96" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.5" fill="#e4e4e7">XI · C</text>
+</svg>
